@@ -1,31 +1,36 @@
 
 import { Phone, Mail, MapPin, Landmark } from 'lucide-react';
+import Image from 'next/image';
 import Link from 'next/link';
 
 
 const Footer = () => {
+  const slogan = "Building Excellence, Delivering Trust";
+
   return (
     <footer className="bg-gray-900 text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Company Info */}
           <div className="col-span-1 md:col-span-2">
-            <div className="flex items-center space-x-2 mb-4">
-              <Landmark className="h-8 w-8 text-blue-400" />
-              <span className="text-xl font-bold">BuildTech</span>
+            <div className="flex items-center space-x-2 mb-4 bg-white">
+               <Image
+                src="/Ben-ALB.png"
+                alt="BuildTech Logo"
+                className="h-8 w-auto"
+                width={100}
+                height={100}
+                />
             </div>
-            <p className="text-gray-300 mb-4">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui tempora vel obcaecati odio. Cupiditate
-              fuga id asperiores natus! Molestias, saepe.
-            </p>
+             <h2 className="text-gray-300 mb-4">{slogan}</h2>
             <div className="space-y-2">
               <div className="flex items-center space-x-2">
                 <Phone className="h-4 w-4 text-blue-400" />
-                <span className="text-gray-300">+2340 1234 5678</span>
+                <span className="text-gray-300">+234(703)-874-9907</span>
               </div>
               <div className="flex items-center space-x-2">
                 <Mail className="h-4 w-4 text-blue-400" />
-                <span className="text-gray-300">info@mail.com</span>
+                <span className="text-gray-300">info@benalbservices.com</span>
               </div>
               <div className="flex items-center space-x-2">
                 <MapPin className="h-4 w-4 text-blue-400" />

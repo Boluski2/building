@@ -13,15 +13,13 @@ export const AboutMission = () => (
         <MissionCard 
           icon={Target}
           title="Our Mission"
-          description="Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod enim ipsam odit dolor provident? Ea nihil corporis id illum culpa?"
-          // description="To provide innovative, sustainable, and cost-effective civil engineering solutions that enhance communities and improve quality of life."
+          description="We are committed to delivering dependable construction and engineering services shaped by thoughtful design, enduring quality, and a deep understanding of our clients’ needs and the communities we operate in. Through every project, we aim to create lasting impact, support local development, minimize environmental footprint, and build with sustainability at the core of our operations."
           gradient="from-blue-600 to-blue-800"
         />
         <MissionCard 
           icon={Globe}
           title="Our Vision"
-          description="Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod enim ipsam odit dolor provident? Ea nihil corporis id illum culpa?"
-          // description="To be the premier civil engineering firm recognized for excellence in design, innovation in practice, and commitment to creating resilient infrastructure."
+          description="To be a leading name in Nigeria’s construction industry, recognized as the firm of choice for delivering purpose-driven projects with integrity, innovative thinking, and a strong commitment to sustainability."
           gradient="from-cyan-600 to-blue-600"
         />
       </div>

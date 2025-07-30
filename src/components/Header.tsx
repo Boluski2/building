@@ -2,9 +2,10 @@
 
 import Link from 'next/link'
 import React, { useState } from 'react'
-import { Landmark, Menu, X } from 'lucide-react'
+import {  Menu, X } from 'lucide-react'
 import { usePathname } from 'next/navigation'
 import { Button } from './ui/button'
+import Image from 'next/image'
 
 
 const Header = () => {
@@ -30,8 +31,13 @@ return (
         <div className="flex justify-between items-center py-4">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2 hover:opacity-80 transition-opacity">
-            <Landmark className="h-8 w-8 text-blue-600" />
-            <span className="text-2xl font-bold text-gray-900">BuildTech</span>
+           <Image
+            src="/Ben-ALB.png"
+            alt="BuildTech Logo"
+            className="h-8 w-auto"
+            width={100}
+            height={100}
+           />
           </Link>
 
           {/* Desktop Navigation */}

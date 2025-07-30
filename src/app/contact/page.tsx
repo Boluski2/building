@@ -336,11 +336,11 @@ const Contact = () => {
                   <div className="space-y-2">
                     <div className="flex items-center space-x-2">
                       <MapPin className="h-4 w-4 text-blue-600 flex-shrink-0" />
-                      <span className="text-gray-700 text-sm sm:text-base">Lagoes, Nigeria</span>
+                      <span className="text-gray-700 text-sm sm:text-base">Abuja, Nigeria.</span>
                     </div>
                     <div className="flex items-center space-x-2">
                       <Clock className="h-4 w-4 text-blue-600 flex-shrink-0" />
-                      <span className="text-gray-700 text-sm sm:text-base">Monday - Friday: 8:00 AM - 6:00 PM</span>
+                      <span className="text-gray-700 text-sm sm:text-base">Monday - Friday: 9:00 AM - 5:00 PM</span>
                     </div>
                   </div>
                 </CardContent>
@@ -400,7 +400,7 @@ const Contact = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <div className="flex items-center space-x-2">
               <Phone className="h-5 sm:h-6 w-5 sm:w-6" />
-              <span className="text-lg sm:text-xl font-bold">+2340 1234 5678</span>
+              <span className="text-lg sm:text-xl font-bold">+234(703)-874-9907</span>
             </div>
             <div className="text-red-200 text-sm sm:text-base">Available 24/7 for critical situations</div>
           </div>

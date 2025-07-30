@@ -8,13 +8,13 @@ import Image from 'next/image';
 const slides = [
   {
     id: 1,
-    title: "Future leading",
-    subtitle1: "architecture, planning,",
-    subtitle2: "and engineering firm",
-    description: "We design sustainable spaces that inspire and endure. Our interdisciplinary approach combines cutting-edge technology with timeless design principles.",
+    title: "Every project reflects our commitment ",
+    subtitle1: "to clients satisfaction ",
+    subtitle2: "and lasting impact.",
+    description: "Every project reflects our commitment to clients satisfaction and lasting impact.",
     bgImage: "https://images.unsplash.com/photo-1487958449943-2429e8be8625?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
     cardImage: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
-    badgeText: "Best Architecture Firm",
+    // badgeText: "Best Architecture Firm",
     mobileBgImage: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
   },
   {
@@ -25,7 +25,7 @@ const slides = [
     description: "Transforming interiors into functional works of art. Our designs blend aesthetics with practicality for spaces that truly inspire.",
     bgImage: "https://images.unsplash.com/photo-1600566752355-35792bedcfea?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
     cardImage: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2058&q=80",
-    badgeText: "Top Interior Design Studio",
+    // badgeText: "Top Interior Design Studio",
     mobileBgImage: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2232&q=80"
   },
   {
@@ -36,7 +36,7 @@ const slides = [
     description: "Creating green spaces that harmonize with urban environments. Our eco-friendly designs promote sustainability and community.",
     bgImage: "https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2110&q=80",
     cardImage: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
-    badgeText: "Green Architecture Award",
+    // badgeText: "Green Architecture Award",
     mobileBgImage: "https://images.unsplash.com/photo-1521747116042-5a810fda9664?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
   }
 ];
@@ -140,7 +140,7 @@ const Hero = () => {
                 </div>
                 
                 {/* Floating Badge */}
-                <div className={`absolute -left-8 -bottom-8 bg-white p-4 sm:p-6 rounded-2xl shadow-2xl w-56 sm:w-64 transition-opacity duration-500 ${fade ? 'opacity-50' : 'opacity-100'}`}>
+                {/* <div className={`absolute -left-8 -bottom-8 bg-white p-4 sm:p-6 rounded-2xl shadow-2xl w-56 sm:w-64 transition-opacity duration-500 ${fade ? 'opacity-50' : 'opacity-100'}`}>
                   <div className="flex items-center gap-3 sm:gap-4">
                     <div className="bg-amber-400 p-2 sm:p-3 rounded-lg">
                       <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 sm:h-6 sm:w-6 text-gray-900" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -152,7 +152,7 @@ const Hero = () => {
                       <p className="text-sm sm:text-base font-bold text-gray-900">{currentData.badgeText}</p>
                     </div>
                   </div>
-                </div>
+                </div> */}
               </div>
             </div>
           </div>

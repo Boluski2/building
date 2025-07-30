@@ -10,17 +10,17 @@
     {
       icon: CheckCircle,
       title: "Integrity", 
-      description: "Building trust through honest communication and ethical practices."
+      description: "We honour our word through consistent actions and work ethics that earn long-term trust."
     },
     {
       icon: Globe,
       title: "Innovation",
-      description: "Embracing cutting-edge technology and sustainable practices."
+      description: "We approach every project by adapting ideas and methods that elevate efficiency, refine design, and deliver long-term value through our work."
     },
     {
       icon: Users,
-      title: "Collaboration",
-      description: "Working closely with clients and communities for lasting impact."
+      title: "Teamwork",
+      description: "We bring together diverse skills and perspectives, aligned by purpose and strengthened by mutual respect."
     }
   ];
 
